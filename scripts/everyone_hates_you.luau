@@ -487,7 +487,6 @@ GameInput.install({
 
 vise.on_tick(function(dt)
     GameInput.next_tick()
-    Input.poll(dt)
     if bannerTime > 0 then bannerTime -= dt end
 
     if Input.combo("everyone_hates_you", SETTINGS.key, SETTINGS.pad) then
@@ -563,4 +562,4 @@ vise.ui.on_hud(function()
     end
 end)
 
-log("Loaded 1.0.0")
+log("Loaded 1.0.1")
